@@ -1,0 +1,1 @@
+function toggleAll(open){document.querySelectorAll('details').forEach(d=>d.open=open)}
